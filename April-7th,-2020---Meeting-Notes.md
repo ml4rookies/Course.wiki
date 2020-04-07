@@ -31,6 +31,10 @@ Sayak: used CSV datasets in AutoML Table, BigQuery ML for a workshop for Sr. Man
 
 ALMO: there are several ways to facilitate learning and usage of ML solution for beginner in particular Tensorflow JS is part of the Tensorflow 2.x
 
+Modified the content index with a section for non-tensorflow technologies facilitating understanding of ML. 
+
+[AI](https://github.com/orgs/Beginner-ML-with-TensorFlow-2-x/projects/1#card-35873134) Move Content Index to GitHub
+
 **Discussion topic:** Math background important? 
 Very fundamental mathematical knowledge. 
 Almo: can share complex topics using visual elements [Grokking Deep Learning]( https://www.manning.com/books/grokking-machine-learning)
