@@ -33,7 +33,7 @@ ALMO: there are several ways to facilitate learning and usage of ML solution for
 
 Modified the content index with a section for non-tensorflow technologies facilitating understanding of ML. 
 
-[AI](https://github.com/orgs/Beginner-ML-with-TensorFlow-2-x/projects/1#card-35873134) Move Content Index to GitHub
+*[Action Item](https://github.com/orgs/Beginner-ML-with-TensorFlow-2-x/projects/1#card-35873134) Move Content Index to GitHub
 
 **Discussion topic:** Math background important? 
 Very fundamental mathematical knowledge. 
