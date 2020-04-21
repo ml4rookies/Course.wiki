@@ -1,9 +1,9 @@
 ## Agenda
-  * [[Attendees|May-5th,-2020---Meeting-Notes#Attendees]]
-  * [[Announcements|May-5th,-2020---Meeting-Notes#Announcements]]
-  * [[Action Items|May-5th,-2020---Meeting-Notes#Action-Items]]
-  * [[Updates|May-5th,-2020---Meeting-Notes#Updates]]
-  * [[Q&A|#QA]]
+  * [[Attendees|May-5th,-2020-Meeting-Notes#Attendees]]
+  * [[Announcements|May-5th,-2020-Meeting-Notes#Announcements]]
+  * [[Action Items|May-5th,-2020-Meeting-Notes#Action-Items]]
+  * [[Updates|May-5th,-2020-Meeting-Notes#Updates]]
+  * [[Q&A|May-5th,-2020-Meeting-Notes#QA]]
 
 ## Attendees
 **almo, [add you ldap here]**
