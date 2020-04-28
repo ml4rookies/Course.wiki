@@ -18,6 +18,7 @@ Each team's duties are:
   * Report updates during the bi-weekly meetings.
 
 Now, the teams assigned for each sections.
+
 **Introduction**
 * Consider quick introduction to Python / Package management / Environment Setup
 * Definition of Machine Learning
@@ -39,7 +40,7 @@ Team: **Imran + almo**
 * MNIST or Fashion MNIST lab using TF2.0 on Colab
 * Tensor Board
 
-Team: **Rafa + Tatiana**
+Team: **Rafa + Tatiana + Sayak Paul**
 
 **Advance topics**
 * The importance of quality data: where the bias comes from
@@ -48,7 +49,7 @@ Team: **Rafa + Tatiana**
 * TFData
 * Pipelines
 
-Team: **almo + Abhishek**
+Team: **almo + Abhishek + Sayak Paul**
 
 **Next Steps**
 * Guide to the next step learning
