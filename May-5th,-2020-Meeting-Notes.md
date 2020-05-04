@@ -17,20 +17,24 @@
 Review [task](https://github.com/orgs/Beginner-ML-with-TensorFlow-2-x/projects/1)
 
 ## Updates
-**Introduction**
-Leading team: Tatiana + JuanTomas
 
-**Machine Learning**
-Leading team: Imran + almo
+**ML Introduction**
+Leading team: @avecaile + @bazarum + @almo
+
+**ML Fundamentals**
+Leading team: @imransalam + @almo
 
 **Tooling**
-Leading team: Rafa + Tatiana
+Leading team: @rafaelsf80 + @avecaile + @sayakpaul
 
-**Advance topics**
-Leading team: almo + Abhishek
+**ML Advance topics**
+Leading team: @almo + @meabhishekkumar + @sayakpaul
 
 **Next Steps**
-Leading team: Juantomas + Oleksandr
+Leading team: @bazarum + @sashko-zakharchuk
+
+**References**
+Leading team: all
 
 ## Q&A
 Please, write down here your questions before/during the meeting.
