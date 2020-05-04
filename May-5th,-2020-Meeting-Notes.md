@@ -22,8 +22,9 @@ Review [task](https://github.com/orgs/Beginner-ML-with-TensorFlow-2-x/projects/1
 Leading team: @avecaile + @bazarum + @almo
 
 **ML Fundamentals**
-Leading team: @imransalam + @almo
-Discussion: Review the [first version](https://github.com/Beginner-ML-with-TensorFlow-2-x/Course/tree/fundamental/01%20Fundamentals) of subcategories for the section. 
+ 
+ * Leading team: @imransalam + @almo
+  * Discussion: Review the [first version](https://github.com/Beginner-ML-with-TensorFlow-2-x/Course/tree/fundamental/01%20Fundamentals) of subcategories for the section. 
 
 **Tooling**
 Leading team: @rafaelsf80 + @avecaile + @sayakpaul
