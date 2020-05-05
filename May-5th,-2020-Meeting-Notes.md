@@ -6,6 +6,8 @@
   * [[Q&A|May-5th,-2020-Meeting-Notes#QA]]
 
 ## Attendees
+  * Samuel Marks @SamuelMarks
+
 **almo, [add you ldap here]**
 
 ## Announcements
