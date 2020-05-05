@@ -13,7 +13,7 @@
   * [Rafa](https://github.com/rafaelsf80)
   * [Tatiana](https://github.com/avecaile) 
   * [Bram](https://github.com/bramvoets)
-  * [Aqsa](https://github.com/Aqsa-Khan)
+  * [Aqsa](https://github.com/Aqsa-K)
   * [Imran](https://github.com/imransalam)
 
 ## Announcements
