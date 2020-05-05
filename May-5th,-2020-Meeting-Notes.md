@@ -8,7 +8,7 @@
 ## Attendees
   * Samuel Marks [@SamuelMarks](https://github.com/SamuelMarks)
 
-**almo, [add you ldap here]**
+**almo, imran, aqsa, [add you ldap here]**
 
 ## Announcements
 * Infrastructure: Please be sure you're in!
