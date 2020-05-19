@@ -24,6 +24,7 @@ Review [task](https://github.com/orgs/Beginner-ML-with-TensorFlow-2-x/projects/1
 ## Discussion Topics
 
  * New name of the GitHubOrganization: ml4rookies
+ * Review different alternatives for the website.
 
 ## Updates
 
