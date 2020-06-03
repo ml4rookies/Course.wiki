@@ -14,7 +14,7 @@ Request access to get it!
 
 ## Announcements
 
-* Infrastructure: Please be sure you're in!
+* Infrastructure: From now on, we won't share notes/invites out of our communication channels. If you want to be posted, Please be sure you're in!
   * [Mailing list](https://groups.google.com/forum/#!forum/ml-content)
   * [Github Organization](https://github.com/orgs/ml4rookies/)
 * This meeting will recording, sharing it later with the team members; if you don't agree on that, please switch off you camera and mic.
