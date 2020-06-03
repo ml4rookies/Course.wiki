@@ -2,7 +2,9 @@
 
   | [[Attendees|June-2nd,-2020-Meeting-Notes#Attendees]] | [[Announcements|June-2nd,-2020-Meeting-Notes#Announcements]] | [[Action Items|June-2nd,-2020-Meeting-Notes#Action-Items]] | [[Updates|June-2nd,-2020-Meeting-Notes#Updates]] | [[Q&A|June-2nd,-2020-Meeting-Notes#QA]]|
 
-Video recording of the meeting is [here](https://youtu.be/kgdin_8MObc) Accesible under request.
+If you missed our meeting, video recording is [here](https://youtu.be/kgdin_8MObc) 
+
+Request access to get it!
 
 ## Attendees
 
