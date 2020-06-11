@@ -23,7 +23,7 @@ Review task
 
 ## Discussion Topics
 
-Content:
+Content ([Issue #5](https://github.com/ml4rookies/ml4rookies.github.io/issues/5)):
   * Structure / Format of the content: in order to facilitate the deployment in the platforms, the content should have a standardised structure and format. Let's discuss about it.
   * In addition to the material, we should also specify about quiz, questions, code challenges, etc...  
 
