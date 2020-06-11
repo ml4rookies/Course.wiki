@@ -27,5 +27,9 @@ Content:
   * Structure / Format of the content: in order to facilitate the deployment in the platforms, the content should have a standardised structure and format. Let's discuss about it.
   * In addition to the material, we should also specify about quiz, questions, code challenges, etc...  
 
+Vision / Mission:
+  * Our Vision: the development of machine learning content, organically supported by the community can be updated faster, empowering more people.  
+  * Our Mission: With this in mind, we command ourselves in the development of training content for newcomers on Machine Learning, focusing on a proper overview not just of the programming or mathematical aspect of the ML but also in other elements such as ML principles, ML Product development and ML Pipeline. 
+
 ## Updates
 
