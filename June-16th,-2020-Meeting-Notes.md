@@ -31,5 +31,11 @@ Vision / Mission:
   * Our Vision: the development of machine learning content, organically supported by the community can be updated faster, empowering more people.  
   * Our Mission: With this in mind, we command ourselves in the development of training content for newcomers on Machine Learning, focusing on a proper overview not just of the programming or mathematical aspect of the ML but also in other elements such as ML principles, ML Product development and ML Pipeline. 
 
+Code of Conduct: we should have a proper code of conduct for our community. Recently, FreeBSD analyse several and propose a few for discussion. We could review them and choose the most convinient.
+  * LLVM based. Details [here](https://github.com/freebsd/core.10-public-docs/blob/master/CoC/llvm-based.md)
+  * Golang based. Details [here](https://github.com/freebsd/core.10-public-docs/blob/master/CoC/golang-based.md)
+  * Others: please put your proposal here.
+
+
 ## Updates
 
