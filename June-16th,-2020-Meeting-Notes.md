@@ -34,6 +34,7 @@ Vision / Mission:
 Code of Conduct: we should have a proper code of conduct for our community. Recently, FreeBSD analyse several and propose a few for discussion. We could review them and choose the most convinient.
   * LLVM based. Details [here](https://github.com/freebsd/core.10-public-docs/blob/master/CoC/llvm-based.md)
   * Golang based. Details [here](https://github.com/freebsd/core.10-public-docs/blob/master/CoC/golang-based.md)
+  * EFF Public Project. Details [here](https://www.eff.org/pages/eppcode) 
   * Others: please put your proposal here.
 
 
