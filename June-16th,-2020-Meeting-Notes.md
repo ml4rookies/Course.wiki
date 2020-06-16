@@ -1,6 +1,6 @@
 ## Agenda
 
-| [[Attendees|June-2nd,-2020-Meeting-Notes#Attendees]] | [[Announcements|June-2nd,-2020-Meeting-Notes#Announcements]] | [[Action Items|June-2nd,-2020-Meeting-Notes#Action-Items]] | [[Updates|June-2nd,-2020-Meeting-Notes#Updates]] | [[Q&A|June-2nd,-2020-Meeting-Notes#QA]]|
+| [[Attendees|June-16th,-2020-Meeting-Notes#Attendees]] | [[Announcements|June-16th,-2020-Meeting-Notes#Announcements]] | [[Action Items|June-16th,-2020-Meeting-Notes#Action-Items]] | [[Updates|June-16th,-2020-Meeting-Notes#Updates]] | [[Q&A|June-16th,-2020-Meeting-Notes#QA]]|
 
 If you missed our meeting, video recording is [here](https://youtu.be/AMrCzb_xQyk)
 
