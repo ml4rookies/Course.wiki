@@ -65,6 +65,7 @@ Regarding content:
 
   * there are some sections still to be develop. For the existing ones, we should start developing not just the material but also questions, quiz and exercise to evaluate the learnings of the participants.
   * Aqsa is working to integrate more content into section Fundamentals. She is using a [Google Doc](https://docs.google.com/document/d/10TD3dHNesN6buXOvuRMEY55HC6MbGWCa69MgbnKIX3c/edit?usp=sharing) and she has to migrate to markdown. [PanDoc](https://pandoc.org/) might be helpful here.
+  * We need to start considering educational / didactical of the content. Some interesting link [here](https://max2c.com/learning-how-to-learn/)
 
 Regarding infrastructure, 
 
