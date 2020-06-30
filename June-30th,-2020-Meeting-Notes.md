@@ -9,7 +9,7 @@ Request access to get it!
 ## Attendees
 
   | [Aqsa](https://github.com/Aqsa-K) | [almo](https://github.com/almo)| [Samuel](https://github.com/SamuelMarks)
-  | [Aneidi](https://github.com/aabedraba)| [avecaile](https://github.com/avecaile)
+  | [Aneidi](https://github.com/aniediudo)| [avecaile](https://github.com/avecaile)
   | [Rafa](https://github.com/rafaelsf80)| 
 
 ## Announcements
@@ -62,10 +62,8 @@ Discussion about several ideas about graphical resources: logo, fonts, section h
 
 [Aqsa](https://github.com/Aqsa-K) need to check the copyrights of the images she included in the sections she has been working before to decided 
 
-[Aneidi]
-  * Pitching some communities / 
-  * TFUG groups. to consideres
-  * 
+[Aneidi](https://github.com/aniediudo)
+  * Pitching about ML4Rookies
 
 Updates from [Aqsa](https://github.com/Aqsa-K)
  
