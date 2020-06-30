@@ -2,7 +2,7 @@
 
 | [[Attendees|June-30th,-2020-Meeting-Notes#Attendees]] | [[Announcements|June-30th,-2020-Meeting-Notes#Announcements]] | [[Action Items|June-30th,-2020-Meeting-Notes#Action-Items]] | [[Updates|June-30th,-2020-Meeting-Notes#Updates]] | [[Q&A|June-30th,-2020-Meeting-Notes#QA]]|
 
-If you missed our meeting, video recording is [here]
+If you missed our meeting, video recording is [here](https://youtu.be/W42t1KpRQ_w)
 
 Request access to get it!
 
