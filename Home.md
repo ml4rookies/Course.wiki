@@ -1,5 +1,5 @@
 # Meeting notes
-* [[08 July 28th, 2020 - Agenda Next Meeting|July-28th,-2020-Meeting-Notes]]
+* [[09 July 28th, 2020 - Agenda Next Meeting|July-28th,-2020-Meeting-Notes]]
 * [[08 July 14th, 2020 |July-14th,-2020-Meeting-Notes]]
 * [[07 June 30th, 2020 |June-30th,-2020-Meeting-Notes]]
 * [[06 June 16th, 2020 |June-16th,-2020-Meeting-Notes]]
