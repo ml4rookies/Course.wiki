@@ -6,7 +6,7 @@
 
 ## Discussion
 
- [margaretmz](https://github.com/margaretmz) started the [ML GDE Organization](https://github.com/ml-gde) on GitHub, recently launched to host ML GDE projects. Since the the obvious synergies with [ML4Rookies](https://github.com/ml4rookies), we are discussing how to connect both organizations. 
+ [margaretmz](https://github.com/margaretmz) started the [ML GDE Organization](https://github.com/ml-gde) on GitHub with the support of Soonson, recently launched to host ML GDE projects. Since the the obvious synergies with [ML4Rookies](https://github.com/ml4rookies), we are discussing how to connect both organizations. 
 
 [margaretmz](https://github.com/margaretmz), GDG Seattle lead organiser and an ML GDE, during today's meeting went over the two repos currently under the [ML GDE Organization](https://github.com/ml-gde): 
 
