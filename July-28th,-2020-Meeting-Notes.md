@@ -24,8 +24,12 @@ Review task
   * [Infrastructure](https://github.com/orgs/ml4rookies/projects/2)
 
 ## Discussion Topics
+  
+  * Release of the ML4Rookies V1.0
 
 ## Updates
+
+  * Transfer of the Repository 
 
 ## Q&A
 
