@@ -29,7 +29,7 @@ Review task
 
 ## Updates
 
-  * Transfer of the Repository 
+  * Transfer of the Course repository Technical details [here](https://docs.github.com/en/enterprise/2.14/user/articles/transferring-a-repository)
 
 ## Q&A
 
