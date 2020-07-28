@@ -41,7 +41,24 @@ From [technical](https://docs.github.com/en/enterprise/2.14/user/articles/transf
 
 ## Updates
 
-Regarding content
+**IMPORTANT: Regarding Edition** 
+
+Meeting with [angel](https://github.com/DelgadoPanadero) later today, discussing about edition. We two will lead this part. Those interested in help, please take a look of the details below.
+
+We agree edition guidelines:
+
+  * Review content end2end.
+  * Focus on completeness of the content, closing the release V0.9
+  * Creation of issues allowing rest of the team to contribute.
+
+In oder to facilitate edition reviews, we have created this share doc: [ML4Rookies V0.9 Edition Notes](https://docs.google.com/document/d/1gIIX2MA5kw3nPvwTJEf-Q-VwZv2PqOWQmnf3OkFB8OI/edit#) 
+
+Next editors meeting will be Friday 31st, 17:00 CET.
+Calendar Invite [here](https://calendar.google.com/event?action=TEMPLATE&tmeid=MGQxdXNrYnQ3aTlobDIyNW45NWxyNmFxdWEgdjVvc2JnY3ZwZzNoZjlraWs4YmtnbGx1NW9AZw&tmsrc=v5osbgcvpg3hf9kik8bkgllu5o%40group.calendar.google.com)
+
+Please let us know if you have any questions.
+
+**Regarding content**
 
 [Aqsa](https://github.com/Aqsa-K) has been working in the advance content and she might help to complete missing parts.
  
