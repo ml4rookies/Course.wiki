@@ -2,11 +2,13 @@
 
 | [[Attendees|August-11th,-2020-Meeting-Notes#Attendees]] | [[Announcements|August-11th,-2020-Meeting-Notes#Announcements]] | [[Action Items|August-11th,-2020-Meeting-Notes#Action-Items]] | [[Discussion Topics|August-11th,-2020-Meeting-Notes#Discussion-Topics]] | [[Updates|August-11th,-2020-Meeting-Notes#Updates]] | [[Q&A|August-11th,-2020-Meeting-Notes#QA]]|
 
-[Video recording (pending)](youtube.com)
+[Video recording](https://youtu.be/UVFr_ZbdriU)
 
 ## Attendees
 
-  [almo](https://github.com/almo)
+  | [almo](https://github.com/almo)| [PaulPauls](https://github.com/PaulPauls)| [Tatiana](https://github.com/avecaile)
+  | [Umut](https://github.com/umutcanaltin)|[Angel](https://github.com/DelgadoPanadero)
+  | [Abdallah](https://github.com/aabedraba)|
 
 ## Announcements
 
@@ -43,6 +45,13 @@ and the different architectures.
 
 ## Updates
 
+**OpenEdX**:
+[Abdallah](https://github.com/aabedraba) is testing the platform with a VM configuration, to be able to start development locally and change the login options in EdX to use Google Gmail API instead of SMTP. 
+
+Note: For the short term, we should focus on the production of the OpenEdX format for our content and not in launching a service.
+Clarify the plans with [Samuel](https://github.com/SamuelMarks)
+
+[PaulPauls](https://github.com/PaulPauls) offers help with the review of the content.
 
 ## Q&A
 
