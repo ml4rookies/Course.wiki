@@ -1,5 +1,6 @@
 # Meeting notes
-* [[August 25th, 2020 - Agenda Next Meeting|August-25th,-2020-Meeting-Notes]]
+* [[September 8th, 2020 - Agenda Next Meeting|September-8th,-2020-Meeting-Notes]]
+* [[August 25th, 2020 |August-25th,-2020-Meeting-Notes]]
 * [[August 11th, 2020 |August-11th,-2020-Meeting-Notes]]
 * [[July 28th, 2020 |July-28th,-2020-Meeting-Notes]]
 * [[July 21th, 2020 - Sync up Meeting Almo & Margaret Re: ML-GDE Org on GitHub|July-21th,-2020-Sync-up-Meeting-Almo-and-Margaret]]
